@@ -2,8 +2,10 @@
   "name": "backend",
   "version": "1.0.0",
   "type": "module",
-  "main": "server.js",
+  "main": "eventmanagement_server.js",
   "scripts": {
+    "start": "node init && node eventmanagement_server.js",
+    "dev": "node init && nodemon eventmanagement_server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],

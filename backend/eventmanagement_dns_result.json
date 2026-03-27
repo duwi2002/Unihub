@@ -1,0 +1,1 @@
+[{"name":"ac-odtudsj-shard-00-00.mh0wlk2.mongodb.net","port":27017,"priority":0,"weight":0,"type":"SRV"},{"name":"ac-odtudsj-shard-00-01.mh0wlk2.mongodb.net","port":27017,"priority":0,"weight":0,"type":"SRV"},{"name":"ac-odtudsj-shard-00-02.mh0wlk2.mongodb.net","port":27017,"priority":0,"weight":0,"type":"SRV"}]
